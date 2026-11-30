@@ -2,7 +2,7 @@ services:
   zyra-server:
     build: ./server
     ports:
-      - "8765:8765"
+      - "127.0.0.1:8765:8765"   # loopback only; drop "127.0.0.1:" to expose it on your network
     volumes:
       - ./_work:/data
     env_file:
@@ -18,7 +18,7 @@ services:
       context: .
       dockerfile: Dockerfile.editor
     ports:
-      - "5173:5173"
+      - "127.0.0.1:5173:5173"   # loopback only; drop "127.0.0.1:" to expose it on your network
     environment:
       - VITE_BACKEND_URL=http://zyra-server:8765
       - VITE_USE_POLLING=1
