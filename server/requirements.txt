@@ -4,5 +4,5 @@ zyra[api]>=0.1.47,<1
 # Required by zyra CLI at runtime for date/period parsing (e.g. --since-period)
 python-dateutil>=2.8,<3
 # Required by zyra process pad-missing for image processing
-Pillow>=10.0,<11
+Pillow>=13.0,<14
 requests>=2.28,<3
